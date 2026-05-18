@@ -15,7 +15,7 @@
 2. Open phpMyAdmin
 3. Import `database.sql`
 4. Open:
-   `http://localhost/resume_builder_free_php/index.php`
+   `http://localhost/resume_builder/index.php`
 
 ## Important
 This version uses browser print to save PDF:
