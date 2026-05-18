@@ -29,7 +29,7 @@ For advanced direct PDF download, add Dompdf later.
 
 ## Admin Panel
 URL:
-http://localhost/resume_builder_free_php/admin/login.php
+http://localhost/resume_builder/admin/login.php
 
 Login:
 Username: admin
@@ -67,7 +67,7 @@ OPENAI_API_KEY=your_api_key_here
 Admin direct URL access is protected.
 Open admin only from:
 
-http://localhost/resume_builder_free_php/admin/login.php
+http://localhost/resume_builder/admin/login.php
 
 Username: admin
 Password: admin123
