@@ -1,0 +1,63 @@
+.resume-sheet{width:850px;min-height:1100px;background:#fff;margin:0 auto;padding:45px;color:#111827;box-shadow:0 20px 60px rgba(0,0,0,.12);font-family:Arial,sans-serif}
+.resume-sheet h1{font-size:36px;margin-bottom:5px}
+.resume-sheet .role{font-size:18px;color:#475467;margin-bottom:12px}
+.resume-sheet .contact{font-size:13px;color:#344054;border-bottom:2px solid #111827;padding-bottom:12px;margin-bottom:18px}
+.resume-sheet h2{font-size:17px;text-transform:uppercase;letter-spacing:1px;margin:20px 0 8px;color:#111827;border-bottom:1px solid #d0d5dd;padding-bottom:5px}
+.resume-sheet p{font-size:14px;line-height:1.65;white-space:pre-line}
+.resume-sheet .two-col{display:grid;grid-template-columns:260px 1fr;gap:28px}
+.resume-sheet .side{background:#111827;color:#fff;padding:28px;margin:-45px 0 -45px -45px}
+.resume-sheet .side h1{color:#fff;font-size:30px}
+.resume-sheet .side h2{color:#fff;border-color:rgba(255,255,255,.3)}
+.resume-sheet .side p,.resume-sheet .side .role{color:#e5e7eb}
+.t-modern-blue h1,.t-modern-blue h2{color:#2563eb}
+.t-creative-purple h1,.t-creative-purple h2{color:#7c3aed}
+.t-dark-pro{background:#111827;color:#fff}.t-dark-pro h1,.t-dark-pro h2{color:#93c5fd}.t-dark-pro .contact{color:#e5e7eb;border-color:#334155}.t-dark-pro p,.t-dark-pro .role{color:#d1d5db}
+.t-gradient-orange{border-top:18px solid #f97316}.t-gradient-orange h1,.t-gradient-orange h2{color:#ea580c}
+.t-corporate-gold h1,.t-corporate-gold h2{color:#a16207}
+.t-developer-black{border-left:18px solid #111827}.t-developer-black h2{background:#111827;color:#fff;padding:8px;border:0}
+.t-designer-pink h1,.t-designer-pink h2{color:#db2777}
+.t-timeline-red h2{color:#dc2626}
+.t-two-column-sky h1,.t-two-column-sky h2{color:#0284c7}
+.t-elegant-serif{font-family:Georgia,serif}.t-elegant-serif h1{font-size:42px}
+.t-clean-gray h1,.t-clean-gray h2{color:#374151}
+.t-premium-indigo{border-radius:0;border-top:22px solid #4f46e5}.t-premium-indigo h1,.t-premium-indigo h2{color:#4f46e5}
+.t-startup-teal h1,.t-startup-teal h2{color:#0f766e}
+.ats-template{box-shadow:none;border:1px solid #ddd}.ats-template h1{font-size:32px}.ats-template h2{color:#000;border-bottom:1px solid #000}
+@media print{.resume-sheet{width:100%;box-shadow:none;margin:0;padding:35px}.resume-sheet .side{margin:-35px 0 -35px -35px}}
+
+
+/* Dynamic color and photo support */
+.resume-sheet h2{
+    color:var(--resume-color)!important;
+}
+.resume-sheet .contact{
+    border-bottom-color:var(--resume-color)!important;
+}
+.resume-top{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+}
+.resume-photo{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--resume-color);
+}
+.side-photo{
+    width:115px;
+    height:115px;
+    margin-bottom:18px;
+    border-color:#fff;
+}
+.t-developer-black h2{
+    background:var(--resume-color)!important;
+    color:#fff!important;
+}
+.t-gradient-orange{
+    border-top-color:var(--resume-color)!important;
+}
+.t-premium-indigo{
+    border-top-color:var(--resume-color)!important;
+}
